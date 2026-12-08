@@ -1,133 +1,138 @@
-# Padrão de Desenvolvimento de Projetos
+# Software Project Development Standard
 
-> Manual de referência para conceber, planejar, construir, testar, publicar e manter aplicações de forma consistente.
+> A practical reference for defining, planning, building, testing, releasing, and maintaining software consistently.
 
-Este repositório define **como organizamos e desenvolvemos nossos projetos**. Ele é a fonte de referência que deve ser consultada sempre que um novo projeto for iniciado.
+This repository defines **how projects are conceived and developed**. Consult it whenever a new project starts.
 
-A regra é simples: **não começar pela programação**. Primeiro entendemos o problema, definimos a solução, registramos as decisões de produto, marca e tecnologia e, então, desenvolvemos.
+The rule is simple: **do not start with code**. First understand the problem, define the solution, record product, brand, and technical decisions, and only then implement it.
 
-Este padrão orienta o trabalho sem engessar as escolhas. Cada projeto pode ter tecnologias e necessidades diferentes, desde que as decisões sejam justificadas e documentadas.
+This standard provides a repeatable process without forcing every project to use the same technology. Choices may vary as long as they are justified and documented.
 
----
+**Language policy:** every project must provide its main `README.md` in English and a Brazilian Portuguese version in `README.pt-BR.md`. The project documentation must also be available in both languages whenever it is part of the project's maintained documentation.
 
-## Objetivos
+## Goals
 
-- Criar um processo repetível para todos os projetos.
-- Evitar decisões improvisadas e retrabalho.
-- Definir produto, escopo, identidade visual e arquitetura antes da implementação.
-- Escolher tecnologias de acordo com o problema, não por moda ou hábito.
-- Documentar decisões, custos, segurança e operação.
-- Facilitar manutenção, continuidade e apresentação pública dos projetos.
+- Establish a repeatable process for every project.
+- Avoid improvised decisions and preventable rework.
+- Define the product, scope, visual identity, and architecture before implementation.
+- Select technologies based on the problem, not trends or habit.
+- Document decisions, costs, security, and operations.
+- Make maintenance, continuity, and public presentation easier.
 
-## Fluxo oficial
+## Official workflow
 
-Siga as etapas na ordem. Uma etapa pode ser revisitada quando surgir informação nova; registre a alteração e seu motivo.
+Follow these stages in order. Revisit a stage when new information emerges, and record what changed and why.
 
-| Etapa | Entrega mínima |
+| Stage | Minimum deliverable |
 |---|---|
-| 01. Ideia | Problema, oportunidade e hipótese de solução |
-| 02. Definição do produto | Objetivo, público, proposta de valor e escopo |
-| 03. Nome e posicionamento | Nome, descrição curta e domínio/identificadores desejados |
-| 04. Identidade visual | Logo, paleta, tipografia e regras de aplicação |
-| 05. Requisitos e experiência | Funcionalidades, fluxos, telas e critérios de aceite |
-| 06. Arquitetura | Componentes, integrações, comunicação e decisões técnicas |
-| 07. Dados e acesso | Banco, modelo de dados, autenticação e autorização |
-| 08. Infraestrutura e custos | Hospedagem, serviços, domínio, limites e estimativa de custos |
-| 09. Planejamento | Estrutura, tarefas, prioridades e marcos |
-| 10. Implementação | Código, versionamento, revisão e documentação |
-| 11. Testes e qualidade | Testes, segurança, acessibilidade e validação |
-| 12. Publicação | Ambientes, deploy, monitoramento e procedimento de retorno |
-| 13. Operação e evolução | Backup, suporte, manutenção e roadmap |
+| 01. Idea | Problem, opportunity, and solution hypothesis |
+| 02. Product definition | Goal, audience, value proposition, and scope |
+| 03. Name and positioning | Name, short description, and desired domain/identifiers |
+| 04. Visual identity | Logo, color palette, typography, and usage rules |
+| 05. Requirements and experience | Features, user flows, screens, and acceptance criteria |
+| 06. Architecture | Components, integrations, communication, and technical decisions |
+| 07. Data and access | Database, data model, authentication, and authorization |
+| 08. Infrastructure and costs | Hosting, services, domain, limits, and cost estimate |
+| 09. Planning | Structure, tasks, priorities, and milestones |
+| 10. Implementation | Code, version control, review, and documentation |
+| 11. Testing and quality | Tests, security, accessibility, and validation |
+| 12. Release | Environments, deployment, monitoring, and rollback procedure |
+| 13. Operations and evolution | Backups, support, maintenance, and roadmap |
 
-## Como iniciar um projeto novo
+## Starting a new project
 
-1. Consulte este repositório antes de criar a aplicação.
-2. Crie o repositório do novo projeto e copie os arquivos de `templates/` para a documentação dele.
-3. Preencha primeiro `CHECKLIST-PROJETO.md` e `DEFINICAO-DO-PROJETO.md`.
-4. Registre arquitetura e escolhas técnicas em `ARQUITETURA-TECNICA.md`.
-5. Não marque uma decisão como concluída sem registrar a justificativa e, quando aplicável, alternativas consideradas.
-6. Só inicie a implementação depois de definir o escopo inicial, a arquitetura suficiente para a primeira versão e os critérios de aceite.
-7. Atualize a documentação quando o projeto mudar.
+1. Consult this repository before creating the application.
+2. Create the new project's repository and copy the files from `templates/` into its documentation.
+3. Complete `CHECKLIST-PROJETO.md` and `DEFINICAO-DO-PROJETO.md` first.
+4. Record architecture and technical choices in `ARQUITETURA-TECNICA.md`.
+5. Do not mark a decision as complete without recording its rationale and, when relevant, the alternatives considered.
+6. Start implementation only after defining the initial scope, the architecture needed for the first release, and acceptance criteria.
+7. Keep documentation up to date as the project changes.
+8. Create and maintain both README files: `README.md` in English and `README.pt-BR.md` in Brazilian Portuguese. Keep their information consistent.
 
-## Princípios obrigatórios
+## Mandatory principles
 
-- **Problema antes da tecnologia:** a stack deve servir ao produto.
-- **Simplicidade consciente:** não adicionar serviços, camadas ou dependências sem necessidade.
-- **Segurança desde o início:** menor privilégio, validação de entradas, proteção de segredos e regras de acesso.
-- **Dados íntegros:** migrações e mudanças de estrutura precisam ser planejadas; nunca alterar dados de clientes sem estratégia segura.
-- **Custos transparentes:** identificar serviços pagos, limites gratuitos, cobrança variável e dependências externas.
-- **Documentação viva:** README, configuração, decisões e instruções devem refletir o sistema real.
-- **Mudanças conservadoras em sistemas ativos:** preservar compatibilidade, rotas, dados e fluxos existentes.
-- **Acessibilidade e responsividade:** considerar diferentes dispositivos e formas de interação.
-- **Entrega verificável:** cada funcionalidade deve ter critérios claros e ser testada.
+- **Problem before technology:** the stack must serve the product.
+- **Intentional simplicity:** do not add services, layers, or dependencies without a reason.
+- **Security from the start:** least privilege, input validation, secret protection, and access rules.
+- **Data integrity:** plan migrations and structural changes; never change customer data without a safe strategy.
+- **Transparent costs:** identify paid services, free-tier limits, variable billing, and external dependencies.
+- **Living documentation:** README files, configuration, decisions, and instructions must reflect the actual system.
+- **Conservative changes in active systems:** preserve compatibility, routes, data, and existing workflows.
+- **Accessibility and responsiveness:** consider different devices and interaction methods.
+- **Verifiable delivery:** every feature must have clear acceptance criteria and be tested.
+- **Bilingual documentation:** maintain English and Brazilian Portuguese README files and keep both versions aligned.
 
-## Critérios para escolher tecnologias
+## Technology selection criteria
 
-Antes de selecionar uma ferramenta, avaliar:
+Before choosing a tool, evaluate:
 
-1. Adequação aos requisitos e à experiência desejada.
-2. Conhecimento da equipe e facilidade de manutenção.
-3. Segurança, confiabilidade e maturidade.
-4. Integração com a arquitetura existente.
-5. Custo atual e custo provável com crescimento.
-6. Limites, dependência de fornecedor e possibilidade de migração.
-7. Documentação, comunidade e suporte.
-8. Compatibilidade com hospedagem e operação.
+1. Fit with requirements and the intended user experience.
+2. Team knowledge and ease of maintenance.
+3. Security, reliability, and maturity.
+4. Integration with the existing architecture.
+5. Current cost and likely cost as usage grows.
+6. Limits, vendor lock-in, and migration options.
+7. Documentation, community, and support.
+8. Hosting and operational compatibility.
 
-Não existe stack universal. O catálogo em [Catálogo de tecnologias](catalogo/README.md) lista opções já utilizadas e orienta quando avaliá-las.
+There is no universal stack. The [technology catalog](en/catalog/README.md) lists tools already used and provides guidance for evaluating them.
 
-## Documentação do padrão
+## Standard documentation
 
-### Metodologia
-- [Fluxo de desenvolvimento](metodologia/fluxo-de-desenvolvimento.md)
-- [Identidade visual](metodologia/identidade-visual.md)
-- [Arquitetura e decisões técnicas](metodologia/arquitetura.md)
-- [Banco de dados e autenticação](metodologia/banco-de-dados.md)
-- [Segurança](metodologia/seguranca.md)
-- [Infraestrutura, publicação e manutenção](metodologia/publicacao.md)
+### Methodology
+- [Development workflow](en/methodology/development-workflow.md)
+- [Visual identity](en/methodology/visual-identity.md)
+- [Architecture and technical decisions](en/methodology/architecture.md)
+- [Database and authentication](en/methodology/database.md)
+- [Security](en/methodology/security.md)
+- [Infrastructure, release, and maintenance](en/methodology/release-and-maintenance.md)
 
-### Catálogo tecnológico
-- [Catálogo geral](catalogo/README.md)
-- [Linguagens e frameworks](catalogo/linguagens-e-frameworks.md)
-- [Bancos de dados e serviços de dados](catalogo/bancos-de-dados.md)
-- [Infraestrutura e ferramentas](catalogo/infraestrutura-e-ferramentas.md)
+### Technology catalog
+- [Catalog overview](en/catalog/README.md)
+- [Languages and frameworks](en/catalog/languages-and-frameworks.md)
+- [Databases and data services](en/catalog/databases.md)
+- [Infrastructure and tools](en/catalog/infrastructure-and-tools.md)
 
-### Modelos para copiar para cada projeto
-- [Checklist completo](templates/CHECKLIST-PROJETO.md)
-- [Definição do projeto](templates/DEFINICAO-DO-PROJETO.md)
-- [Arquitetura técnica](templates/ARQUITETURA-TECNICA.md)
+### Templates to copy into each project
+- [Project checklist](en/templates/PROJECT-CHECKLIST.md)
+- [Project definition](en/templates/PROJECT-DEFINITION.md)
+- [Technical architecture](en/templates/TECHNICAL-ARCHITECTURE.md)
 
-## Definition of Ready — pronto para começar a desenvolver
+### Portuguese documentation
+See [README.pt-BR.md](README.pt-BR.md) for the Brazilian Portuguese version and links to the original Portuguese documents.
 
-A implementação da primeira versão pode começar quando:
+## Definition of Ready — ready to start implementation
 
-- [ ] O problema e o público estão definidos.
-- [ ] O objetivo e o escopo inicial estão documentados.
-- [ ] As funcionalidades prioritárias estão identificadas.
-- [ ] O nome provisório ou definitivo está registrado.
-- [ ] A direção visual está definida ou explicitamente adiada.
-- [ ] A arquitetura inicial está documentada.
-- [ ] Banco de dados e autenticação foram avaliados, inclusive a decisão de não utilizar algum deles.
-- [ ] Hospedagem, integrações e custos conhecidos foram avaliados.
-- [ ] Riscos, dados sensíveis e requisitos de segurança foram identificados.
-- [ ] Existem critérios de aceite para as funcionalidades prioritárias.
+The first version may enter implementation when:
 
-## Definition of Done — pronto para entregar uma versão
+- [ ] The problem and audience are defined.
+- [ ] The goal and initial scope are documented.
+- [ ] Priority features are identified.
+- [ ] A provisional or final name is recorded.
+- [ ] The visual direction is defined or explicitly deferred.
+- [ ] The initial architecture is documented.
+- [ ] Database and authentication needs have been evaluated, including a decision not to use them.
+- [ ] Hosting, integrations, and known costs have been evaluated.
+- [ ] Risks, sensitive data, and security requirements are identified.
+- [ ] Acceptance criteria exist for priority features.
 
-- [ ] Funcionalidades entregues atendem aos critérios de aceite.
-- [ ] Testes relevantes foram executados.
-- [ ] Não há segredos ou credenciais no repositório.
-- [ ] Regras de acesso e validações foram verificadas.
-- [ ] Interface foi validada em tamanhos de tela relevantes.
-- [ ] README e instruções de execução foram atualizados.
-- [ ] Configurações de ambiente e deploy foram documentadas.
-- [ ] Backup, monitoramento e procedimento de recuperação foram avaliados.
-- [ ] Limitações conhecidas foram registradas.
+## Definition of Done — ready to release a version
 
-## Governança deste padrão
+- [ ] Delivered features meet their acceptance criteria.
+- [ ] Relevant tests have been run.
+- [ ] No secrets or credentials are stored in the repository.
+- [ ] Access rules and validations have been checked.
+- [ ] The interface has been checked at relevant screen sizes.
+- [ ] English and Brazilian Portuguese README files and execution instructions are up to date.
+- [ ] Environment and deployment configuration is documented.
+- [ ] Backups, monitoring, and recovery procedures have been evaluated.
+- [ ] Known limitations have been recorded.
 
-Este manual é uma referência evolutiva. Ao adicionar uma tecnologia ao catálogo, registrar sua finalidade, vantagens, limitações, custos relevantes e exemplos de uso. Ao alterar o fluxo, atualizar também os templates para que novos projetos recebam a versão vigente.
+## Governance
 
-**Versão:** 1.0  
-**Idioma principal da documentação:** português (Brasil)  
-**Escopo:** projetos de software web, mobile, APIs, automações e ferramentas internas.
+This standard is a living reference. When adding a technology to the catalog, record its purpose, strengths, limitations, relevant costs, and usage examples. When changing the workflow, update the templates as well so new projects receive the current standard.
+
+**Version:** 1.1  
+**Primary repository language:** English, with a complete Brazilian Portuguese version  
+**Scope:** web, mobile, API, automation, and internal-tool software projects.

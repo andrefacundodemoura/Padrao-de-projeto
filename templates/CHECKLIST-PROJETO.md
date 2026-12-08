@@ -75,6 +75,7 @@
 - [ ] Funcionalidades implementadas em incrementos.
 - [ ] Commits claros e frequentes.
 - [ ] Documentação atualizada.
+- [ ] Os dois READMEs foram atualizados quando houve mudanças relevantes na apresentação ou instruções do projeto.
 - [ ] Dependências revisadas.
 
 ## 11. Testes e segurança

@@ -65,7 +65,7 @@
 
 ## 09. Planejamento
 - [ ] Repositório criado e descrição adicionada.
-- [ ] README inicial preparado.
+- [ ] `README.md` em inglês preparado.\n- [ ] `README.pt-BR.md` em português do Brasil preparado.\n- [ ] Os dois READMEs apresentam informações equivalentes e atualizadas.
 - [ ] Tarefas priorizadas.
 - [ ] Riscos críticos e provas de conceito identificados.
 - [ ] Marcos e critérios de conclusão definidos.

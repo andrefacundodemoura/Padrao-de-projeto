@@ -1,6 +1,6 @@
 # Padrão de Desenvolvimento de Projetos
 
-> Manual de referência para conceber, planejar, construir, testar, publicar e manter aplicações de forma consistente.
+ > Manual de referência para conceber, planejar, construir, testar, publicar e manter aplicações de forma consistente.\n\n**English version:** [README.md](README.md) · [Complete English documentation](en/README.md)
 
 Este repositório define **como organizamos e desenvolvemos nossos projetos**. Ele é a fonte de referência que deve ser consultada sempre que um novo projeto for iniciado.
 
